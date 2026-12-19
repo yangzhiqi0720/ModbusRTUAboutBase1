@@ -1,0 +1,6 @@
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\ModbustRTUBase\bin\Debug\ModbustRTUBase.dll
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\ModbustRTUBase\bin\Debug\ModbustRTUBase.pdb
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\ModbustRTUBase\obj\Debug\ModbustRTUBase.csproj.AssemblyReference.cache
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\ModbustRTUBase\obj\Debug\ModbustRTUBase.csproj.CoreCompileInputs.cache
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\ModbustRTUBase\obj\Debug\ModbustRTUBase.dll
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\ModbustRTUBase\obj\Debug\ModbustRTUBase.pdb

@@ -1,0 +1,13 @@
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\bin\Debug\Thinger.ModbusRTUAboutBase.exe.config
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\bin\Debug\Thinger.ModbusRTUAboutBase.exe
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\bin\Debug\Thinger.ModbusRTUAboutBase.pdb
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\bin\Debug\ModbustRTUBase.dll
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\bin\Debug\ModbustRTUBase.pdb
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\obj\Debug\Thinger.ModbusRTUAboutBase.csproj.AssemblyReference.cache
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\obj\Debug\Thinger.ModbusRTUAboutBase.Properties.Resources.resources
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\obj\Debug\Thinger.ModbusRTUAboutBase.csproj.GenerateResource.cache
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\obj\Debug\Thinger.ModbusRTUAboutBase.csproj.CoreCompileInputs.cache
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\obj\Debug\Thinger.ModbusRTUAboutBase.csproj.CopyComplete
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\obj\Debug\Thinger.ModbusRTUAboutBase.exe
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\obj\Debug\Thinger.ModbusRTUAboutBase.pdb
+C:\Users\yangzhiqi\source\repos\Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase\obj\Debug\Thinger.ModbusRTUAboutBase.FramMain.resources
