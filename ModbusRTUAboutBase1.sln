@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 16
 VisualStudioVersion = 16.0.37823.30
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Thinger.ModbusRTUAboutBase", "Thinger.ModbusRTUAboutBase\Thinger.ModbusRTUAboutBase.csproj", "{D4A20704-EBA8-45E2-8FB2-2245A6C6211F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModbusRTUAboutBase", "Thinger.ModbusRTUAboutBase\ModbusRTUAboutBase.csproj", "{D4A20704-EBA8-45E2-8FB2-2245A6C6211F}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModbustRTUBase", "ModbustRTUBase\ModbustRTUBase.csproj", "{87FB379C-2706-421F-87AE-D2C8F7C6B474}"
 EndProject
